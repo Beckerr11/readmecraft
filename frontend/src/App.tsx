@@ -57,10 +57,10 @@ type Preferences = {
   search: string;
 };
 
-const platformBrand = "DouglasDev";
+const platformBrand = "Becker";
 
 const profileDefaults = {
-  "brand": "DouglasDev",
+  "brand": "Becker",
   "name": "ReadmeCraft",
   "slug": "readmecraft",
   "tagline": "Editor tecnico para documentacao de repositorios com padrao profissional.",
@@ -74,7 +74,7 @@ const profileDefaults = {
     "detailsLabel": "Conteudo tecnico esperado",
     "createButton": "Adicionar secao",
     "workspaceTitle": "Workspace de documentacao tecnica",
-    "workspaceDescription": "Mantenha padrao DouglasDev de README em todos os repositorios."
+    "workspaceDescription": "Mantenha padrao Becker de README em todos os repositorios."
   },
   "mvp": [
     "Organizacao de secoes criticas para README forte.",
@@ -697,7 +697,7 @@ export default function App() {
 
         <section className="section split" data-reveal>
           <article>
-            <p className="label">Execucao DouglasDev</p>
+            <p className="label">Execucao Becker</p>
             <h2>Playbook claro para entregar com consistencia.</h2>
             <ol className="track">
               {meta.workflow.map((step) => (
@@ -719,7 +719,7 @@ export default function App() {
         <p>
           {platformBrand} • {meta.name}
         </p>
-        <p>{new Date().getFullYear()} - DouglasDev</p>
+        <p>{new Date().getFullYear()} - Becker</p>
       </footer>
     </div>
   );

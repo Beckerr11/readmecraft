@@ -8,7 +8,7 @@ import pino from "pino";
 import { z } from "zod";
 
 const projectProfile = {
-  "brand": "DouglasDev",
+  "brand": "Becker",
   "name": "ReadmeCraft",
   "slug": "readmecraft",
   "tagline": "Editor tecnico para documentacao de repositorios com padrao profissional.",
@@ -22,7 +22,7 @@ const projectProfile = {
     "detailsLabel": "Conteudo tecnico esperado",
     "createButton": "Adicionar secao",
     "workspaceTitle": "Workspace de documentacao tecnica",
-    "workspaceDescription": "Mantenha padrao DouglasDev de README em todos os repositorios."
+    "workspaceDescription": "Mantenha padrao Becker de README em todos os repositorios."
   },
   "mvp": [
     "Organizacao de secoes criticas para README forte.",
@@ -56,7 +56,7 @@ const projectProfile = {
     }
   ]
 } as const;
-const platformBrand = "DouglasDev";
+const platformBrand = "Becker";
 
 type WorkItemStatus = "open" | "done";
 type Priority = "high" | "medium" | "low";
